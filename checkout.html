@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Checkout 💳</title>
+</head>
+
+<body style="text-align:center; font-family:Arial;">
+
+<h1>💳 Checkout</h1>
+
+<form onsubmit="return placeOrder()">
+<input placeholder="👤 Name" required><br><br>
+<input placeholder="🏠 Address" required><br><br>
+<input placeholder="📞 Phone" required><br><br>
+
+<button type="submit">Place Order ✅</button>
+</form>
+
+<script>
+function placeOrder(){
+    alert("🎉 Order Placed Successfully!");
+    localStorage.removeItem("cart");
+    return true;
+}
+</script>
+
+</body>
+</html>
